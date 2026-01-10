@@ -58,3 +58,5 @@ pacman -Syu obs-studio --noconfirm
 ## music player
 ## file sharing
 pacman -Syu localsend --noconfirm
+
+## 

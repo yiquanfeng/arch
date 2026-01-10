@@ -51,3 +51,4 @@ pacman -Syu archlinuxcn-keyring --noconfirm
 
 ## sudoers
 sed -i "s/# %wheel ALL=(ALL:ALL) : ALL/%wheel ALL=(ALL:ALL) : ALL/" /etc/sudoers
+
